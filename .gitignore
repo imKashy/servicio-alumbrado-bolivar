@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# VS Code y Java
+.vscode/
+.settings/
+.project
+.classpath
+*.class
+*.jar
+
+# Temporales de Excel / Sistema
+.DS_Store
+Thumbs.db
